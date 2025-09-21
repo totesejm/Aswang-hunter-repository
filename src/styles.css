@@ -1,0 +1,5 @@
+body { font-family: system-ui, Arial; padding: 20px; background: #0b1020; color: #e6eef8; }
+.start-screen, .story-screen, .ending-screen { max-width: 800px; margin: 0 auto; background: rgba(255,255,255,0.03); padding: 18px; border-radius: 8px; }
+.choice { display: block; margin: 8px 0; padding: 8px 12px; border-radius: 6px; background: rgba(255,255,255,0.04); color: inherit; border: none; cursor: pointer; }
+.choice.disabled { opacity: 0.5; cursor: not-allowed; }
+.hud { display:flex; gap: 12px; justify-content: space-between; margin-bottom: 12px; }
